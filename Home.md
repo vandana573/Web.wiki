@@ -45,7 +45,7 @@ WebStorm IDE –Creating New Project
 ![](https://github.com/vandana573/Web/blob/main/docs/Screenshot%2017.png)
 
 WebStorm IDE -Creating html file
-https://github.com/vandana573/Web/blob/main/docs/Screenshot%2018.png
+![](https://github.com/vandana573/Web/blob/main/docs/Screenshot%2018.png)
 
 WebStorm IDE -Run html file
 ![](https://github.com/vandana573/Web/blob/main/docs/Screenshot%2019.png)
