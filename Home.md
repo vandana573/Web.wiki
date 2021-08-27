@@ -50,9 +50,11 @@ WebStorm IDE -Creating html file
 WebStorm IDE -Run html file
 ![](https://github.com/vandana573/Web/blob/main/docs/Screenshot%2019.png)
 
-
+<html>
+<body>
 <iframe src="https://umsystem.hosted.panopto.com/Panopto/Pages/Embed.aspx?id=ff0650fb-e520-4836-92af-ad9101701b8b&autoplay=false&offerviewer=true&showtitle=true&showbrand=false&captions=false&interactivity=all" height="405" width="720" style="border: 1px solid #464646;" allowfullscreen allow="autoplay"></iframe>
-
+</body>
+</html>
 
 
 
