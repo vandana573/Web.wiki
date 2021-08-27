@@ -37,13 +37,18 @@ Created an account in WebStorm IDE using UMKC student email id
 ![](https://github.com/vandana573/Web/blob/main/docs/Screenshot%20(13).png)
 
 Installing WebStorm and opening account
+![](https://github.com/vandana573/Web/blob/main/docs/Screenshot%2014.png)
+![](https://github.com/vandana573/Web/blob/main/docs/Screenshot%2015.png)
+![](https://github.com/vandana573/Web/blob/main/docs/Screenshot%2016.png)
 
 WebStorm IDE –Creating New Project
-
+![](https://github.com/vandana573/Web/blob/main/docs/Screenshot%2017.png)
 
 WebStorm IDE -Creating html file
+https://github.com/vandana573/Web/blob/main/docs/Screenshot%2018.png
 
 WebStorm IDE -Run html file
+![](https://github.com/vandana573/Web/blob/main/docs/Screenshot%2019.png)
 
 
 
