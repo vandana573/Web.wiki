@@ -1,4 +1,5 @@
 Web_ICP3
+
 Task1:
 Build the game of rock paper scissors using JavaScript.
 
@@ -23,3 +24,14 @@ User choice is done by using switch statements where I wrote different possibili
 Finally it calls the respective function called win(), lose(), tie() based on the cases in switch statement and gives the alert popup.
 ![](https://github.com/vandana573/Web/blob/main/ICP-3/RPS%20game/Wiki%20Images/Snip5.PNG)
 ![](https://github.com/vandana573/Web/blob/main/ICP-3/RPS%20game/Wiki%20Images/Snip6.PNG)
+
+Output:
+Here is the output for the game and different cases of winning, losing and when it's drawed.
+
+![](https://github.com/vandana573/Web/blob/main/ICP-3/RPS%20game/Wiki%20Images/Snip7.PNG)
+![](https://github.com/vandana573/Web/blob/main/ICP-3/RPS%20game/Wiki%20Images/Snip8.PNG)
+![](https://github.com/vandana573/Web/blob/main/ICP-3/RPS%20game/Wiki%20Images/Snip9.PNG)
+![](https://github.com/vandana573/Web/blob/main/ICP-3/RPS%20game/Wiki%20Images/Snip10.PNG)
+
+
+Task2:
