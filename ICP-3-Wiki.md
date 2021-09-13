@@ -58,3 +58,5 @@ Final output and different snips with different sizes of the screen to show its 
 ![](https://github.com/vandana573/Web/blob/main/ICP-3/RPS%20game/Wiki%20Images/Snip17.PNG)
 ![](https://github.com/vandana573/Web/blob/main/ICP-3/RPS%20game/Wiki%20Images/Snip18.PNG)
 ![](https://github.com/vandana573/Web/blob/main/ICP-3/RPS%20game/Wiki%20Images/Snip19.PNG)
+
+Video link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ead2f833-ce24-4586-b628-ada101837ed3
