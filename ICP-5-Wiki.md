@@ -1,0 +1,30 @@
+ICP-5 WIKI
+
+1.To-do application:
+Develop a basic to-do list application using Angular (not AngularJS)elements, which are discussed and used in Use Case
+
+Downloaded the given dump file for the given requirement.
+
+Write functions to add, delete and complete tasks in to-do application
+
+Output:
+![](https://github.com/vandana573/Web/blob/main/ICP-5/wiki/snip1.png)
+
+Completing a task (Represented by strike through text)
+![](https://github.com/vandana573/Web/blob/main/ICP-5/wiki/snip2.png)
+
+Deleting a task (Tasks completely removed)
+![](https://github.com/vandana573/Web/blob/main/ICP-5/wiki/snip3.PNG)
+
+Adding new tasks (Tasks get appended at the end of the list)
+![](https://github.com/vandana573/Web/blob/main/ICP-5/wiki/snip4.PNG)
+
+2. Countdown Timer:
+Develop a basic countdown timer application using Angular (not AngularJS)elements discussed and used in Use Case. The Countdown Timer's objective is to provide a continuously decrementing display of the months, days, hours, minutes, and seconds to a user-entered event.
+
+Output:
+Countdown timer starts running by default
+![](https://github.com/vandana573/Web/blob/main/ICP-5/wiki/snip5.PNG)
+
+We can also custom select date using date picker
+![](https://github.com/vandana573/Web/blob/main/ICP-5/wiki/snip6.png)
