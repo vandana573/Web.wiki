@@ -4,8 +4,13 @@ ICP-5 WIKI
 Develop a basic to-do list application using Angular (not AngularJS)elements, which are discussed and used in Use Case
 
 Downloaded the given dump file for the given requirement.
+![](https://github.com/vandana573/Web/blob/main/ICP-5/wiki/snip8.png)
+![](https://github.com/vandana573/Web/blob/main/ICP-5/wiki/snip9.PNG)
 
 Write functions to add, delete and complete tasks in to-do application
+![](https://github.com/vandana573/Web/blob/main/ICP-5/wiki/snip10.PNG)
+![](https://github.com/vandana573/Web/blob/main/ICP-5/wiki/snip11.PNG)
+![](https://github.com/vandana573/Web/blob/main/ICP-5/wiki/snip12.PNG)
 
 Output:
 ![](https://github.com/vandana573/Web/blob/main/ICP-5/wiki/snip1.png)
