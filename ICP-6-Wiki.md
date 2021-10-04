@@ -1,4 +1,4 @@
-##ICP-6 WIKI## 
+ICP-6 WIKI
 
 1. Create an application in Angular which displays nearby restaurants (Hint: Use Foursquare API)
 2. Create an application in Angular which displays recipes (Hint: Use EDAMAM API)
