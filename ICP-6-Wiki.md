@@ -6,9 +6,11 @@ If possible, combine both the APIs in a single application.
 Here we will be using 2 APIs called Foursquare and EDAMAM in our application.
 
 ## GitHub Repository## 
+
 https://github.com/UMKC-APL-WebMobileProgramming/ICP6-vandana573/tree/main/ICP-6/Mashup
 
 Code
+
 ![](https://github.com/vandana573/Web/blob/main/ICP-6/images/snip12.png)
 ![](https://github.com/vandana573/Web/blob/main/ICP-6/images/snip13.png)
 ![](https://github.com/vandana573/Web/blob/main/ICP-6/images/snip14.png)
