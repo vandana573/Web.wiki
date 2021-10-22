@@ -39,3 +39,5 @@ If given credentials doesn't match with the values in the code, it gives a popup
 Empty values:
 
 If given no inputs for username and password, It says Username and Password shouldn't be empty.
+
+Added internet permission in the AndroidManifest.xml file to enable internet access in the device/emulator 
