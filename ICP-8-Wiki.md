@@ -10,6 +10,7 @@ e.When clicked on the 'LOGOUT' button, the screen should navigate to the login s
 
 # Software required:
 Android
+
 JDK
 
 Login Code:
