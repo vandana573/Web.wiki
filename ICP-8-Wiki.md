@@ -1,13 +1,21 @@
 ICP 8
 
 ICP Group 42
+
 Name: Vandana Maddi
+
 Email: vmndk@umsystem.edu
+
 Partner Name: Priyanka Kunala
+
 Partner email: pspdm6@umsystem.edu
+
 Partner Repository: https://github.com/UMKC-APL-WebMobileProgramming/ICP8-priyanka0697
+
 ICP Report: https://github.com/vandana573/Web/wiki/ICP-8-Wiki
+
 ICP Video: 
+
 GitHub (Sourcecode): https://github.com/UMKC-APL-WebMobileProgramming/ICP8-vandana573/tree/main/ICP-8
 
 # Simple Login: 
@@ -36,31 +44,37 @@ Login Code:
 
 Calling login() function where it checks-
 
-If Username & Password are not empty. If not empty then checks username=Vandana & password=Maddi and redirects to Home page
+If Username & Password are not empty. If not empty then checks username=Vandana & password=Maddi and redirects to Home page(MainActivity.XML)
 
 ![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip1.PNG)
 
 MainActivity.XML
 
 I have dragged 2 plain text components and 1 button
+
 ![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip2.PNG)
 
 ViewActivity.XML
 
 Here, I have dragged a text box and a button and named it as logout.
+
 ![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip3.PNG)
 
 Logout Code:
 
 After clicking Logout button, Calls logout code and redirects to homepage
+
 ![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip4.PNG)
 
 Outputs:
 
 Login Screen:
 
-![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip7.PNG)
+Below is the login screen for entering credentials.
+
 ![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip5.PNG)
+
+![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip7.PNG)
 
 Home Page:
 
