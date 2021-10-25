@@ -14,7 +14,7 @@ Partner Repository: https://github.com/UMKC-APL-WebMobileProgramming/ICP8-priyan
 
 ICP Report: https://github.com/vandana573/Web/wiki/ICP-8-Wiki
 
-ICP Video: 
+ICP Video: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=1d91fcb7-4bd7-4e3f-80b6-adcc005e7456
 
 GitHub (Sourcecode): https://github.com/UMKC-APL-WebMobileProgramming/ICP8-vandana573/tree/main/ICP-8
 
