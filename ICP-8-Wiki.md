@@ -1,5 +1,15 @@
 ICP 8
 
+ICP Group 42
+Name: Vandana Maddi
+Email: vmndk@umsystem.edu
+Partner Name: Priyanka Kunala
+Partner email: pspdm6@umsystem.edu
+Partner Repository: https://github.com/UMKC-APL-WebMobileProgramming/ICP8-priyanka0697
+ICP Report: https://github.com/vandana573/Web/wiki/ICP-8-Wiki
+ICP Video: 
+GitHub (Sourcecode): https://github.com/UMKC-APL-WebMobileProgramming/ICP8-vandana573/tree/main/ICP-8
+
 # Simple Login: 
 
 Create a basic login application 
@@ -45,13 +55,22 @@ Logout Code:
 After clicking Logout button, Calls logout code and redirects to homepage
 ![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip4.PNG)
 
-Home Page:
-![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip6.PNG)
+Outputs:
 
 Login Screen:
-![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip5.PNG)
+
 ![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip7.PNG)
+![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip5.PNG)
+
+Home Page:
+
+After giving correct crendentials, it will redirect you to below HomePage.
+
+![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip6.PNG)
+
+
 Invalid Credentials:
 
 If given credentials doesn't match with the values in the code, it gives a popup saying Incorrect Credentials.
+
 ![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip8.PNG)
