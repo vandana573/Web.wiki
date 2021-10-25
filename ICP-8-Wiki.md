@@ -26,18 +26,32 @@ Login Code:
 
 Calling login() function where it checks-
 
-If Username & Password are not empty. If not empty then checks username=vandana & password=maddi and redirects to Home page
+If Username & Password are not empty. If not empty then checks username=Vandana & password=Maddi and redirects to Home page
+
+![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip1.PNG)
+
+MainActivity.XML
+
+I have dragged 2 plain text components and 1 button
+![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip2.PNG)
+
+ViewActivity.XML
+
+Here, I have dragged a text box and a button and named it as logout.
+![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip3.PNG)
 
 Logout Code:
 
 After clicking Logout button, Calls logout code and redirects to homepage
+![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip4.PNG)
 
+Home Page:
+![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip6.PNG)
+
+Login Screen:
+![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip5.PNG)
+![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip7.PNG)
 Invalid Credentials:
 
-If given credentials doesn't match with the values in the code, it gives a popup saying Invalid Username or Password.
-
-Empty values:
-
-If given no inputs for username and password, It says Username and Password shouldn't be empty.
-
-Added internet permission in the AndroidManifest.xml file to enable internet access in the device/emulator 
+If given credentials doesn't match with the values in the code, it gives a popup saying Incorrect Credentials.
+![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip8.PNG)
