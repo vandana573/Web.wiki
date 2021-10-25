@@ -74,6 +74,8 @@ Below is the login screen for entering credentials.
 
 ![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip5.PNG)
 
+Here, I have entered values for username & Password which i have hard coded in MainActivity.java
+
 ![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip7.PNG)
 
 Home Page:
@@ -81,6 +83,8 @@ Home Page:
 After giving correct crendentials, it will redirect you to below HomePage.
 
 ![](https://github.com/vandana573/Web/blob/main/ICP-8/Snips/Snip6.PNG)
+
+After clicking Logout button, it will take you to HomePage.
 
 
 Invalid Credentials:
